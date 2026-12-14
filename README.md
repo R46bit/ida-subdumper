@@ -1,6 +1,7 @@
-# ida-subdumper
+> [!WARNING]
+> **[Deprecated]** Please refer to the section [[Get pseudo code/project from binary with DWARF debug info]](#get-pseudo-codeproject-from-binary-with-dwarf-debug-info) for a better solution. **A prototype is now available at [R46bit/pydwarf4re](https://github.com/R46bit/pydwarf4re.git); if you find it helpful, feel free to submit your contributions.**
 
-**[Deprecated]** Please refer to [[Get pseudo code/project from binary with DWARF debug info]](#get-pseudo-codeproject-from-binary-with-dwarf-debug-info) for a better solution.
+# ida-subdumper
 
 Dump subroutine pseudocodes from LST file produced by IDA Pro.
 
